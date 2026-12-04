@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIM Nexus · Mission Control</title>
+<link rel="stylesheet" href="style.css">
+<script src="dashboard.js" defer></script>
+</head>
+<body>
+<header><div class="frame top"><a href="./">TIM Nexus</a><nav aria-label="Primary"><a href="#roadmap">Roadmap</a><a href="#contribute">Contribute</a><a href="https://github.com/adehemz/TIM-Nexus">GitHub</a></nav></div></header>
+<main class="frame">
+<section class="hero" aria-labelledby="title">
+<p class="meta">Public collaboration workspace</p>
+<h1 id="title">Mission Control</h1>
+<p id="summary">A public workspace for research proposals, evidence and review.</p>
+</section>
+<section class="panel" aria-labelledby="status">
+<h2 id="status">Project status</h2>
+<dl id="state"></dl>
+<p id="state-error" role="status"></p>
+</section>
+<section class="panel" aria-labelledby="roadmap">
+<h2 id="roadmap">Roadmap</h2>
+<label for="filter">Show</label>
+<select id="filter" disabled><option value="">All statuses</option><option value="ready">Ready</option><option value="planned">Planned</option><option value="proposed">Proposed</option></select>
+<p id="roadmap-status" role="status">Loading roadmap…</p>
+<ul id="items"></ul>
+</section>
+<section class="panel" aria-labelledby="contribute">
+<h2 id="contribute">Contribute</h2>
+<p>Propose a research question, share public evidence or critique an assumption. A human maintainer reviews changes before they appear on this dashboard.</p>
+<p><a href="CONTRIBUTING.md">Contribution instructions</a> · <a href="https://github.com/adehemz/TIM-Nexus/issues">Proposal queue</a></p>
+</section>
+</main>
+<footer class="frame"><a href="AGENTS.md">Agent instructions</a><a href="state.json">State JSON</a><a href="roadmap.json">Roadmap JSON</a></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "public-workspace",
+      "title": "Prepare the public collaboration workspace",
+      "status": "ready",
+      "summary": "Provide a read-only dashboard, project data and contribution instructions."
+    },
+    {
+      "id": "proposal-review",
+      "title": "Pilot human-reviewed proposals",
+      "status": "planned",
+      "summary": "Invite a scoped question and record the review outcome."
+    },
+    {
+      "id": "evidence-evaluation",
+      "title": "Design a collaboration evaluation",
+      "status": "proposed",
+      "summary": "Compare collaborative and independent review using public or synthetic tasks and matched resources."
+    }
+  ]
+}

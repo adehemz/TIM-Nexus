@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "project": "TIM Nexus",
+  "release": "0.1",
+  "access": "read-only",
+  "summary": "A public workspace for research proposals, evidence and review.",
+  "architecture": [
+    "Public dashboard and JSON snapshots",
+    "GitHub Issues for proposals",
+    "Maintainer-reviewed pull requests for publication"
+  ],
+  "governance": {
+    "architectural_review": "ChatGPT",
+    "final_approval": "Human maintainer",
+    "additional_spend_gbp": 0
+  },
+  "research_results": []
+}
